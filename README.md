@@ -1,6 +1,4 @@
-<div align="center">
-  <img src="docs/banner.png" alt="Banner Alex Cândido" width="100%">
-</div>
+
 
 ---
 
